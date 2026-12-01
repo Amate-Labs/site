@@ -2,6 +2,7 @@
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
 import GitHubLogo from "../components/GitHubLogo.astro";
+import TikTokLogo from "../components/TikTokLogo.astro";
 
 interface Props {
   title?: string;
@@ -69,6 +70,15 @@ const year = new Date().getFullYear();
         <a class="brand" href="/">Amate Labs</a>
         <nav class="site-nav" aria-label="Primary">
           <a href="/blog/">Blog</a>
+          <a
+            class="tiktok-link"
+            href="https://www.tiktok.com/@amatestudios"
+            aria-label="Amate Labs on TikTok"
+            rel="me noopener"
+            target="_blank"
+          >
+            <TikTokLogo />
+          </a>
           <a
             class="github-link"
             href="https://github.com/Amate-Labs"

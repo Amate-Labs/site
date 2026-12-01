@@ -2,7 +2,7 @@
 title: "A note on notation"
 description: "A stub post that exercises the math pipeline."
 pubDate: 2026-11-16
-draft: false
+draft: true
 ---
 
 This is a placeholder note. Inline math such as $f_\theta(x)$ and $O(n \log n)$ renders at build time.

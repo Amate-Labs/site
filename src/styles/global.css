@@ -121,7 +121,8 @@ ol {
   text-decoration: underline;
 }
 
-.github-link {
+.github-link,
+.tiktok-link {
   display: inline-flex;
   line-height: 0;
 }
