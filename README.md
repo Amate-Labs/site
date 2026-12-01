@@ -25,6 +25,8 @@ npx playwright install chromium
 - `/blog/` post index
 - `/blog/[slug]/` individual posts
 - `/rss.xml` feed
+- `/privacy/` privacy policy
+- `/terms/` terms of service
 - `/404.html`
 
 ## Content

@@ -87,10 +87,23 @@ const year = new Date().getFullYear();
 
       <footer class="site-footer">
         <p>© {year} Amate Labs</p>
-        <nav aria-label="Contact">
-          <a href="mailto:investors@amatelabs.xyz">Investors</a>
-          <a href="mailto:collaborate@amatelabs.xyz">Collaborate</a>
-        </nav>
+        <div class="footer-links">
+          <nav aria-label="Contact">
+            <a href="mailto:investors@amatelabs.xyz">Investors</a>
+            <a href="mailto:collaborate@amatelabs.xyz">Collaborate</a>
+          </nav>
+          <nav aria-label="Legal">
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <!-- Attribution page not built yet. Replace href when it exists. -->
+            <a
+              class="pending-link"
+              href="#"
+              aria-disabled="true"
+              tabindex="-1">Attribution</a
+            >
+          </nav>
+        </div>
       </footer>
     </div>
   </body>
